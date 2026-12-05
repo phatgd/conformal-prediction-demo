@@ -7,7 +7,11 @@ authors = [
     { name = "phatgd", email = "phatduong1011@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "scipy>=1.18.1",
+]
 
 [project.scripts]
 conformal-prediction-demo = "conformal_prediction_demo:main"
@@ -15,3 +19,9 @@ conformal-prediction-demo = "conformal_prediction_demo:main"
 [build-system]
 requires = ["uv_build>=0.12.10,<0.13.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "notebook>=7.6.6",
+]
